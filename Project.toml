@@ -1,0 +1,12 @@
+name = "CryptoAnalysis"
+uuid = "1f543c46-18ef-42cb-8797-d20d5f14e359"
+version = "0.1.0"
+
+[compat]
+julia = "1.6"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

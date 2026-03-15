@@ -1,0 +1,10 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.12.5"
+manifest_format = "2.0"
+project_hash = "f0c3fef3a0965f512c887c5d57b671bce1ac1085"
+
+[[deps.CryptoAnalysis]]
+path = "."
+uuid = "1f543c46-18ef-42cb-8797-d20d5f14e359"
+version = "0.1.0"
